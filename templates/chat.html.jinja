@@ -1,0 +1,31 @@
+{% extends 'base.html.jinja' %}
+
+{% block header %}
+<h1>{% block title %}Chat{% endblock %}</h1>
+{% endblock %}
+
+{% block content %}
+    <h1 class="header p-md-3">Chat Test</h1>
+    <div id="chatView" class="chatView w-max-50vw m-auto">
+        <div id="responses" class="responses"></div>
+    </div>
+    <div class="ui-field width-content m-auto p-sm-1 bg-blue-12 rounded-20 centered">
+        <textarea id="prompt" name="prompt" placeholder="Talk to me" class="v-middle bg-blue w-max-50vw w-min-40vw bg-blue-14 rounded-20 p-sm-1" rows="1" style="resize:none;overflow:hidden" oninput="this.style.height='auto';this.style.height=this.scrollHeight+'px'"></textarea>
+       <button id="postButton" class="ui-icon-button ui-tonal transparent m-2 v-middle" aria-label="Send"
+        hx-post="/ask"
+        hx-target="#responses"
+        hx-swap="beforeend"
+        hx-include="closest div">
+        <svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 511 512.32"><path fill="#fff" d="M9.72 185.88L489.19 1.53c3.64-1.76 7.96-2.08 12.03-.53 7.83 2.98 11.76 11.74 8.78 19.57L326.47 502.56h-.02c-1.33 3.49-3.94 6.5-7.57 8.25-7.54 3.63-16.6.47-20.23-7.06l-73.78-152.97 146.67-209.97-209.56 146.3L8.6 213.64a15.117 15.117 0 01-7.6-8.25c-2.98-7.79.93-16.53 8.72-19.51z"/></svg>
+      </button>
+    </div>
+
+<template id="message-tmpl" lang="text/html">
+    <div class="response" role="note">
+        <div>
+            <span class="author"></span><span class="timestamp">0:00</span><br />
+            <p class="message"></p>
+        </div>
+    </div>
+</template>
+{% endblock %}

@@ -1,0 +1,85 @@
+@import url("https://unpkg.com/open-props");
+.centered {text-align: center;}
+.align-right {text-align: right;}
+.rounded-20 {border-radius: 30px;}
+.rounded-10 {border-radius: 20px;}
+.width-content {width: max-content;}
+.v-middle {vertical-align: middle;}
+
+.flex-wrap {display: flex;}
+.justify-right {justify-content: right;}
+
+.p-sm-1 {padding: .5em;}
+.p-md-3 {padding: var(--size-fluid-3);}
+.pb-md-3 {padding-bottom: var(--size-fluid-3);}
+.pt-md-3 {padding-top: var(--size-fluid-3);}
+
+.transparent {background-color: transparent;}
+
+.bg-blue-12 {background-color: var(--blue-12);}
+.bg-blue-14 {background-color: #0a2b4a;}
+.bg-green-12 {background: var(--green-12);}
+
+.w-max-50vw {max-width: 55vw;}
+.w-min-40vw {min-width: 50vw;}
+
+.m-auto {margin: auto;}
+.m-2 {margin: var(--size-2);}
+
+.header {
+    background: #0a2b4a;
+    margin-bottom: var(--size-2);
+}
+
+.chatView {
+    overflow-y: auto;
+    height: calc(100vh - 18rem);
+    align-content: end;
+    padding-bottom: 2rem;
+}
+
+.responses {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.response {
+    display: flex;
+}
+
+.agent {
+    justify-content: left;
+    padding: var(--size-2) var(--size-2) 0 var(--size-2);
+}
+
+.user {
+    justify-content: right;
+    padding: var(--size-2) var(--size-2) 0 var(--size-2);
+}
+
+.author {
+    font-size: 0.875rem;
+}
+
+.timestamp {
+    padding-left: .5rem;
+    color: #91a0ff;
+    font-size: .8rem;
+}
+
+.user .message {
+    background: #215d94;
+    border-radius: 20px 20px 0 20px;
+}
+
+.agent .message {
+    background: rgb(70, 69, 89);
+    border-radius: 0 20px 20px 20px;
+}
+
+.message {
+    width: max-content;
+    padding: var(--size-2);
+    padding: .3rem 1rem;
+}
