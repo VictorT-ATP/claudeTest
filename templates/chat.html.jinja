@@ -9,8 +9,8 @@
     <div id="chatView" class="chatView w-max-50vw m-auto">
         <div id="responses" class="responses"></div>
     </div>
-    <div class="ui-field width-content m-auto p-sm-1 bg-blue-12 rounded-20 centered">
-        <textarea id="prompt" name="prompt" placeholder="Talk to me" class="v-middle bg-blue w-max-50vw w-min-40vw bg-blue-14 rounded-20 p-sm-1" rows="1" style="resize:none;overflow:hidden" oninput="this.style.height='auto';this.style.height=this.scrollHeight+'px'"></textarea>
+    <div class="ui-field width-content m-auto p-sm-1 rounded-20 centered">
+        <textarea id="prompt" name="prompt" placeholder="Talk to me" class="v-middle w-max-50vw w-min-40vw rounded-20 p-sm-1" rows="1" style="resize:none;overflow:hidden" oninput="this.style.height='auto';this.style.height=this.scrollHeight+'px'"></textarea>
        <button id="postButton" class="ui-icon-button ui-tonal transparent m-2 v-middle" aria-label="Send"
         hx-post="/ask"
         hx-target="#responses"
