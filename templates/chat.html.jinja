@@ -6,6 +6,25 @@
 
 {% block content %}
     <h1 class="header p-md-3">Chat Test</h1>
+    <div class="centered">
+        <div class="ui-card pb-sm-1 m-auto">
+        <div class="m-0">
+            <button id="sysPromptButton" class="ui-actions ui-chip ui-outlined">
+        		<span class="ui-text">System Prompt</span>
+        		<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+        			<path fill="currentColor" d="M5.366 11.116a1.25 1.25 0 0 1 1.768 0L16 19.982l8.866-8.866a1.25 1.25 0 0 1 1.768 1.768l-9.75 9.75a1.25 1.25 0 0 1-1.768 0l-9.75-9.75a1.25 1.25 0 0 1 0-1.768"></path>
+        		</svg>
+        	</button>
+            <button class="ui-chip ui-outlined">Clear Session</button>
+        </div>
+            <div id="sysPromptContainer">
+                <textarea id="systemPrompt" name="system_prompt" placeholder="> Place a System Prompt here" class="v-middle w-max-50vw w-min-40vw rounded-20 p-sm-1" rows="3" style="resize:none;overflow:hidden" ></textarea>
+                <button class="width-content rounded-10 px-sm-1 bg-blue-12">Save</button>
+            </div>
+        </div>
+
+
+    </div>
     <div id="chatView" class="chatView w-max-50vw m-auto">
         <div id="responses" class="responses"></div>
     </div>
@@ -19,7 +38,6 @@
         <svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 511 512.32"><path fill="#fff" d="M9.72 185.88L489.19 1.53c3.64-1.76 7.96-2.08 12.03-.53 7.83 2.98 11.76 11.74 8.78 19.57L326.47 502.56h-.02c-1.33 3.49-3.94 6.5-7.57 8.25-7.54 3.63-16.6.47-20.23-7.06l-73.78-152.97 146.67-209.97-209.56 146.3L8.6 213.64a15.117 15.117 0 01-7.6-8.25c-2.98-7.79.93-16.53 8.72-19.51z"/></svg>
       </button>
     </div>
-
 <template id="message-tmpl" lang="text/html">
     <div class="response" role="note">
         <div>

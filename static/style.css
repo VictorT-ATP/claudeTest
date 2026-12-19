@@ -3,6 +3,7 @@
 .align-right {text-align: right;}
 .rounded-20 {border-radius: 30px;}
 .rounded-10 {border-radius: 20px;}
+.rounded-5 {border-radius: 10px;}
 .width-content {width: max-content;}
 .v-middle {vertical-align: middle;}
 
@@ -10,6 +11,8 @@
 .justify-right {justify-content: right;}
 
 .p-sm-1 {padding: .5em;}
+.px-sm-1 {padding-left: .5em; padding-right: .5em;}
+.pb-sm-1 {padding-bottom: var(--size-fluid-1);}
 .p-md-3 {padding: var(--size-fluid-3);}
 .pb-md-3 {padding-bottom: var(--size-fluid-3);}
 .pt-md-3 {padding-top: var(--size-fluid-3);}
@@ -24,6 +27,7 @@
 .w-min-40vw {min-width: 50vw;}
 
 .m-auto {margin: auto;}
+.m-0 {margin: 0;}
 .m-2 {margin: var(--size-2);}
 
 .header {
@@ -31,11 +35,19 @@
     margin-bottom: var(--size-2);
 }
 
+.hiddenSysPrompt #sysPromptContainer {
+    display: none;
+}
+
 .chatView {
     overflow-y: auto;
-    height: calc(100vh - 18rem);
+    height: calc(100vh - 360px);
     align-content: end;
     padding-bottom: 2rem;
+}
+
+.hiddenSysPrompt .chatView {
+    height: calc(100vh - 244px);
 }
 
 .responses {
@@ -60,6 +72,10 @@
 
 .author {
     font-size: 0.875rem;
+}
+
+.hiddenSysPrompt .sysPromptContainer {
+    display: none;
 }
 
 .timestamp {
